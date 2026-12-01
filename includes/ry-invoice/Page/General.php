@@ -4,8 +4,8 @@ namespace RY\Invoice\V20261004\Page;
 
 defined('ABSPATH') or exit;
 
-use RY\General\V20261116\AbstractAdminPage;
-use RY\General\V20261116\Utils;
+use RY\General\V20261201\AbstractAdminPage;
+use RY\General\V20261201\Utils;
 
 final class General extends AbstractAdminPage
 {
