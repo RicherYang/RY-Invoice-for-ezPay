@@ -377,7 +377,7 @@ msgstr "取消開立中。<br>請耐心等待。"
 msgid "Cancel get"
 msgstr "取消開立"
 
-#: includes/ry-general/Page/html/log-info.php:65
+#: includes/ry-general/Page/html/log-info.php:66
 msgid "Download"
 msgstr "下載"
 
@@ -474,11 +474,11 @@ msgstr "%1$s: 你的<a href=\"%2$s\">授權</a>尚未啟用！"
 msgid "Logs"
 msgstr "紀錄"
 
-#: includes/ry-general/Page/Logs.php:158
+#: includes/ry-general/Page/Logs.php:161
 msgid "Delete successful."
 msgstr "刪除成功。"
 
-#: includes/ry-general/Page/Logs.php:165
+#: includes/ry-general/Page/Logs.php:168
 msgid "Delete failed."
 msgstr "刪除失敗。"
 
@@ -492,7 +492,7 @@ msgstr "檢視紀錄檔 %s"
 msgid "Details"
 msgstr "詳細資訊"
 
-#: includes/ry-general/Page/html/log-info.php:70
+#: includes/ry-general/Page/html/log-info.php:71
 msgid "Delete Permanently"
 msgstr "永久刪除"
 
@@ -525,7 +525,7 @@ msgid " (%s)"
 msgstr " (%s)"
 
 #. translators: %d: Number of days
-#: includes/ry-general/Page/html/log-info.php:74
+#: includes/ry-general/Page/html/log-info.php:77
 #, php-format
 msgid "Log file will delete after %d days"
 msgstr "紀錄檔案將在 %d 天後刪除"

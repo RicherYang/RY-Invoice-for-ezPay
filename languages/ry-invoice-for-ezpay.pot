@@ -2,7 +2,7 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: RY Invoice for ezPay 2026.11.7\n"
+"Project-Id-Version: RY Invoice for ezPay 2026.12.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ry-invoice-for-ezpay\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -225,16 +225,16 @@ msgstr ""
 msgid "Details"
 msgstr ""
 
-#: includes/ry-general/Page/html/log-info.php:65
+#: includes/ry-general/Page/html/log-info.php:66
 msgid "Download"
 msgstr ""
 
-#: includes/ry-general/Page/html/log-info.php:70
+#: includes/ry-general/Page/html/log-info.php:71
 msgid "Delete Permanently"
 msgstr ""
 
 #. translators: %d: Number of days
-#: includes/ry-general/Page/html/log-info.php:74
+#: includes/ry-general/Page/html/log-info.php:77
 #, php-format
 msgid "Log file will delete after %d days"
 msgstr ""
@@ -275,11 +275,11 @@ msgstr ""
 msgid "No logs found."
 msgstr ""
 
-#: includes/ry-general/Page/Logs.php:158
+#: includes/ry-general/Page/Logs.php:161
 msgid "Delete successful."
 msgstr ""
 
-#: includes/ry-general/Page/Logs.php:165
+#: includes/ry-general/Page/Logs.php:168
 msgid "Delete failed."
 msgstr ""
 
